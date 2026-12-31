@@ -46,3 +46,20 @@ main {
     box-shadow: 0 6px 20px rgb(0, 0, 0, 0.35);
 }
 
+
+/* CONTENEDOR INTRODUCCIÓN */
+.introduccion {
+    text-align: center;
+    padding: 40px 30px;
+}
+
+.introduccion h1 {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    margin-bottom: 15px;
+}
+
+.introduccion p {
+    max-width: 65ch;
+    margin: 0 auto;
+    line-height: 1.7;
+}
