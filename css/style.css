@@ -35,3 +35,14 @@ main {
     flex-direction: column;
     gap: 20px;
 }
+
+
+/* CONTENEDORES CONFIG. GENERAL */
+.contenedor {
+    padding: 30px;
+    background-color: rgba(15, 15, 15, 0.88);
+    border: 1px solid #766348;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgb(0, 0, 0, 0.35);
+}
+
