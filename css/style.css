@@ -84,6 +84,22 @@ main {
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
+.tarjeta-personaje img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    background-color: #35342e;
+}
+
+.tarjeta-personaje h3 {
+    display: grid;
+    place-items: center;
+    min-height: 58px;
+    padding: 8px;
+    font-size: 0.95rem;
+}
+
 
 
 /* POSICIÓN RELATIVA DE LAS TARJETAS */
@@ -112,11 +128,14 @@ main {
     margin-top: 56px;
 }
 
+
+
 /* ANIMACIÓN DE LAS TERJETAS DE PERSONAJES */
 .tarjeta-personaje:hover {
     transform: translateY(-8px);
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.5);
 }
+
 
 
 /* VER MAS CONFIG. GENERAL  */
@@ -140,10 +159,11 @@ main {
 }
 
 
+
 /* VER MAS PERSONAJES */
 .ver-mas-personajes {
     grid-column: 3;
     grid-row: 2;
     margin-top: 0;
-    
+    justify-self: center;
 }
